@@ -54,7 +54,15 @@ plt.plot(t,s)
 
 ## Tabular Column
 
+![WhatsApp Image 2025-10-23 at 13 39 32_85d34349](https://github.com/user-attachments/assets/16633b01-1ac3-48ba-a33b-e7d61b4b624c)
+
+
+
 ## Calculation
+
+![WhatsApp Image 2025-10-23 at 13 47 17_8c4c2cc5](https://github.com/user-attachments/assets/a5a9ec7b-c0b2-42a5-9e64-2772744c6598)
+
+
 
 ## Result
 
